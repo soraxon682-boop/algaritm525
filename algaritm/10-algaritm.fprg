@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="10-algaritm"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 04:41:56 TK"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLTJNVlE1MlQ7MjAyNi0xMi0wMzswNDozNToxOSBUSzsyNjY3"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLTJNVlE1MlQ7MjAyNi0xMi0wMzswNDo0MTo1NiBUSzsxOzI3NzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <output expression="a * a * a" newline="True"/>
+            <output expression="6 * (a * a)" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

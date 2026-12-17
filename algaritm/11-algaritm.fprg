@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="11-algaritm"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 05:04:22 TK"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLTJNVlE1MlQ7MjAyNi0xMi0wMzswNDo1Mjo1MSBUSzsyNjYy"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLTJNVlE1MlQ7MjAyNi0xMi0wMzswNTowNDoyMiBUSzsxOzI3NjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="c" expression="(a * a - b * b) * 1/2"/>
+            <output expression="c" newline="True"/>
+            <output expression="a + b + c" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
